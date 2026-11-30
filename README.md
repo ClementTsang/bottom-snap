@@ -12,7 +12,7 @@ which I am now maintaining as the main developer of bottom.
 
 `sudo snap install bottom`
 
-**After installation, run the following commands so the program will run as intended:**
+**After installation, run the following commands so the program will work as intended:**
 
 ```shell
 sudo snap connect bottom:mount-observe
